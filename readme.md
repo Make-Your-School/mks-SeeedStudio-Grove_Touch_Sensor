@@ -29,7 +29,7 @@ difficulty: 'recommend'
 Der Berührungssensor erkennt, sobald sich ein Finger dem Sensor nähert. 
 Dabei spielt es keine Rolle, ob der Finger den Sensor tatsächlich berührt oder dieser sich nur knapp darüber befindet. 
 Er hat damit eine ähnliche Funktion wie ein [Taster](/part/mks-SeeedStudio-Grove_Button/) oder [Schalter](/part/mks-SeeedStudio-Grove_Switch-P/) und kann einen Mikrocontroller steuern. 
-Der Sensor lässt sich direkt oder mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. 
+Der Sensor lässt sich direkt oder mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) anschließen. 
 Die erkannte Berührung (oder Annäherung) wird über ein digitales Signal ausgegeben.
 
 ### Aufbau
