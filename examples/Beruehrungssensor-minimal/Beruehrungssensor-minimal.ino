@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Touch_Sensor_minimal.ino");
+    Serial.println("Beruehrungssensor-minimal.ino");
 
     // der Sensor ist ein Eingang, die LED ein Ausgang
     pinMode(sensorPin, INPUT);
