@@ -1,5 +1,6 @@
 // minimal Beispiel für den Touch Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Touch_Sensor
 
 // Pin, an dem der Touch Sensor angeschlossen ist
 const int sensorPin = 2;
